@@ -1,0 +1,1 @@
+image.tif?&geom=foo.geom&skipcarto=true&skipgeom=false&bands=1,2&gdal:co:COMPRESS=LZW

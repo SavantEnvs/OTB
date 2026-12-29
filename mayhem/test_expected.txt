@@ -1,0 +1,14 @@
+reader.simple=1
+reader.geom=foo.geom
+reader.skipcarto=1
+reader.sdataidx=3
+reader.bands=1:3
+writer.simple=1
+xml.b=hello has=1
+xml.c=42
+xml.items=2
+xml.missing has=0 len=0
+geom.lines=123 has=1
+geom.spacing=10.5
+geom.sensor=SENTINEL-1A
+geom.absent has=0

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xfdu:XFDU xmlns:xfdu="urn:ccsds:schema:xfdu:1" xmlns:safe="http://www.esa.int/safe/sentinel-1.0" xmlns:s1sarl1="http://www.esa.int/safe/sentinel-1.0/sentinel-1/sar/level-1">
+<metadataSection>
+<metadataObject ID="processing"><metadataWrap><xmlData>
+<safe:processing name="SLC Processing" start="2020-01-01T00:00:10.000000" stop="2020-01-01T00:01:00.000000">
+<safe:facility country="Europe" name="Sentinel Production Facility" organisation="ESA Y"><safe:software name="Sentinel-1 IPF" version="003.10"/></safe:facility></safe:processing>
+</xmlData></metadataWrap></metadataObject>
+<metadataObject ID="acquisitionPeriod"><metadataWrap><xmlData>
+<safe:acquisitionPeriod><safe:startTime>2020-01-01T00:00:00.000000</safe:startTime><safe:stopTime>2020-01-01T00:00:25.000000</safe:stopTime></safe:acquisitionPeriod>
+</xmlData></metadataWrap></metadataObject>
+<metadataObject ID="platform"><metadataWrap><xmlData>
+<safe:platform><safe:familyName>SENTINEL-1</safe:familyName><safe:number>A</safe:number>
+<safe:instrument><safe:extension><s1sarl1:instrumentMode><s1sarl1:mode>IW</s1sarl1:mode><s1sarl1:swath>IW</s1sarl1:swath></s1sarl1:instrumentMode></safe:extension></safe:instrument></safe:platform>
+</xmlData></metadataWrap></metadataObject>
+</metadataSection></xfdu:XFDU>
+
+@@@@
+<?xml version="1.0" encoding="UTF-8"?>
+<product>
+<adsHeader><missionId>S1A</missionId><productType>GRD</productType><polarisation>VV</polarisation><mode>IW</mode><startTime>2020-01-01T00:00:00.000000</startTime><stopTime>2020-01-01T00:00:25.000000</stopTime><absoluteOrbitNumber>30000</absoluteOrbitNumber></adsHeader>
+<generalAnnotation><productInformation><pass>Ascending</pass><radarFrequency>5.405e9</radarFrequency><rangeSamplingRate>6.4e7</rangeSamplingRate></productInformation>
+<orbitList count="1"><orbit><time>2020-01-01T00:00:00.000000</time><position><x>1.0</x><y>2.0</y><z>3.0</z></position><velocity><x>1.0</x><y>2.0</y><z>3.0</z></velocity></orbit></orbitList></generalAnnotation>
+<imageAnnotation><imageInformation><azimuthPixelSpacing>10.0</azimuthPixelSpacing><rangePixelSpacing>10.0</rangePixelSpacing><numberOfLines>2</numberOfLines><numberOfSamples>2</numberOfSamples><azimuthFrequency>486.5</azimuthFrequency></imageInformation></imageAnnotation>
+<geolocationGrid><geolocationGridPointList count="1"><geolocationGridPoint><azimuthTime>2020-01-01T00:00:00.000000</azimuthTime><slantRangeTime>5.0e-3</slantRangeTime><line>0</line><pixel>0</pixel><latitude>45.0</latitude><longitude>1.0</longitude><height>100.0</height><incidenceAngle>30.0</incidenceAngle><elevationAngle>28.0</elevationAngle></geolocationGridPoint></geolocationGridPointList></geolocationGrid>
+</product>
+
+@@@@
+<?xml version="1.0" encoding="UTF-8"?>
+<calibration><adsHeader><startTime>2020-01-01T00:00:00.000000</startTime><stopTime>2020-01-01T00:00:25.000000</stopTime></adsHeader>
+<calibrationInformation><absoluteCalibrationConstant>1.0</absoluteCalibrationConstant></calibrationInformation>
+<calibrationVectorList count="1"><calibrationVector><azimuthTime>2020-01-01T00:00:00.000000</azimuthTime><line>0</line><pixel count="2">0 1</pixel><sigmaNought count="2">100.0 100.0</sigmaNought><betaNought count="2">100.0 100.0</betaNought><gamma count="2">100.0 100.0</gamma><dn count="2">100.0 100.0</dn></calibrationVector></calibrationVectorList></calibration>
+
+@@@@
+<?xml version="1.0" encoding="UTF-8"?>
+<noise><adsHeader><startTime>2020-01-01T00:00:00.000000</startTime></adsHeader>
+<noiseVectorList count="1"><noiseVector><azimuthTime>2020-01-01T00:00:00.000000</azimuthTime><line>0</line><pixel count="2">0 1</pixel><noiseLut count="2">1.0 1.0</noiseLut></noiseVector></noiseVectorList></noise>

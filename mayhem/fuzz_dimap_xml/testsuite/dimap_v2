@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Dimap_Document>
+<Metadata_Identification><METADATA_FORMAT version="2.0">DIMAP</METADATA_FORMAT><METADATA_PROFILE>PHR_SENSOR</METADATA_PROFILE></Metadata_Identification>
+<Dataset_Identification><DATASET_NAME>DS_PHR1A_TEST</DATASET_NAME></Dataset_Identification>
+<Raster_Data><Raster_Dimensions><NROWS>100</NROWS><NCOLS>200</NCOLS><NBANDS>4</NBANDS></Raster_Dimensions></Raster_Data>
+<Radiometric_Data><Radiometric_Calibration><Instrument_Calibration><Band_Measurement_List><Band_Radiance><BAND_ID>B0</BAND_ID><GAIN>10.5</GAIN><BIAS>0.0</BIAS></Band_Radiance></Band_Measurement_List></Instrument_Calibration></Radiometric_Calibration></Radiometric_Data>
+<Geometric_Data><Use_Area><Located_Geometric_Values><Acquisition_Angles><AZIMUTH_ANGLE>10.0</AZIMUTH_ANGLE><INCIDENCE_ANGLE>20.0</INCIDENCE_ANGLE></Acquisition_Angles></Located_Geometric_Values></Use_Area></Geometric_Data>
+</Dimap_Document>

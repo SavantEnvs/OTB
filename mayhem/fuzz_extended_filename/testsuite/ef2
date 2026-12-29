@@ -1,0 +1,1 @@
+out.tif?&gdal:co:TILED=YES&streaming:type=tiled&streaming:sizemode=height&streaming:sizevalue=100&writegeom=false&nodata=-9999&double:overwrite=true

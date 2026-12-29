@@ -1,0 +1,26 @@
+// geom
+type: ossimSpot6Model
+sensor: SENTINEL-1A
+number_lines: 100
+number_samples: 200
+support_data.first_line_time: 2020-01-01T00:00:00.000000
+support_data.azimuth_spacing: 10.0
+support_data.range_spacing: 10.0
+support_data.radar_frequency: 5.405e9
+polynomial_format: 
+rpc.line_off: 50.0
+rpc.samp_off: 100.0
+rpc.line_scale: 50.0
+rpc.samp_scale: 100.0
+rpc.lat_off: 45.0
+rpc.long_off: 1.0
+rpc.height_off: 0.0
+rpc.lat_scale: 0.1
+rpc.long_scale: 0.1
+rpc.height_scale: 100.0
+gcp.number: 1
+gcp.gcp_0.x: 0
+gcp.gcp_0.y: 0
+gcp.gcp_0.lon: 1.0
+gcp.gcp_0.lat: 45.0
+gcp.gcp_0.z: 0.0

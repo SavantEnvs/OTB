@@ -1,0 +1,9 @@
+project: savantenvs/OTB
+target: fuzz_extended_filename
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_extended_filename/testsuite
+cmds:
+  - cmd: /mayhem/build/bin/fuzz_extended_filename
+    libfuzzer: true
+    timeout: 30
